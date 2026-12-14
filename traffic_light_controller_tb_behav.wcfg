@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="traffic_light_controller_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="traffic_light_controller_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="539.501 ns"></ZoomEndTime>
+      <Cursor1Time time="119.707 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="311"></NameColumnWidth>
+      <ValueColumnWidth column_width="143"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="9" />
+   <wvobject fp_name="/traffic_light_controller_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/traffic_light_controller_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/traffic_light_controller_tb/x" type="logic">
+      <obj_property name="ElementShortName">x</obj_property>
+      <obj_property name="ObjectShortName">x</obj_property>
+   </wvobject>
+   <wvobject fp_name="/traffic_light_controller_tb/Highway_green" type="logic">
+      <obj_property name="ElementShortName">Highway_green</obj_property>
+      <obj_property name="ObjectShortName">Highway_green</obj_property>
+   </wvobject>
+   <wvobject fp_name="/traffic_light_controller_tb/Highway_yellow" type="logic">
+      <obj_property name="ElementShortName">Highway_yellow</obj_property>
+      <obj_property name="ObjectShortName">Highway_yellow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/traffic_light_controller_tb/Highway_red" type="logic">
+      <obj_property name="ElementShortName">Highway_red</obj_property>
+      <obj_property name="ObjectShortName">Highway_red</obj_property>
+   </wvobject>
+   <wvobject fp_name="/traffic_light_controller_tb/country_green" type="logic">
+      <obj_property name="ElementShortName">country_green</obj_property>
+      <obj_property name="ObjectShortName">country_green</obj_property>
+   </wvobject>
+   <wvobject fp_name="/traffic_light_controller_tb/country_yellow" type="logic">
+      <obj_property name="ElementShortName">country_yellow</obj_property>
+      <obj_property name="ObjectShortName">country_yellow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/traffic_light_controller_tb/country_red" type="logic">
+      <obj_property name="ElementShortName">country_red</obj_property>
+      <obj_property name="ObjectShortName">country_red</obj_property>
+   </wvobject>
+</wave_config>
